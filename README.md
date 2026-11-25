@@ -12,8 +12,8 @@
   <img src="asset/pipeline.jpg" alt="BEV-Patch-PF pipeline overview" width="900">
 </p>
 
-BEV-Patch-PF is a GPS-free geo-localization system for long-horizon offroad localization.
-It combines learned bird's-eye-view (BEV) features, aerial map features, and particle filtering to estimate robot pose over time.
+BEV-Patch-PF is a **cross-view (ground-to-aerial) geo-localization** system for long-horizon, GPS-free off-road robot localization.
+It matches learned bird's-eye-view (BEV) features from onboard sensors against aerial map features within a particle filter to estimate robot pose over time.
 
 
 ## Installation

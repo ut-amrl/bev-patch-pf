@@ -1,7 +1,8 @@
 [project]
 name = "BEV-Patch-PF"
 version = "0.1.0"
-description = "Particle Filtering with BEV-Aerial Feature Matching for Offline Geo-Localization"
+description = "Cross-view geo-localization via particle filtering with BEV-aerial feature matching for off-road robots"
+keywords = ["cross-view geo-localization", "geo-localization", "bird's-eye-view", "aerial imagery", "particle filter", "off-road", "robotics"]
 readme = "README.md"
 requires-python = ">=3.12"
 license = {text = "MIT"}
